@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script> <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            width: 400px;
+            min-height: 250px;
+            background-color: #f3f4f6;
+        }
+        .container { padding: 20px; }
+        .header { display: flex; align-items: center; margin-bottom: 16px; }
+        .header img { width: 32px; height: 32px; margin-right: 12px; }
+        .header h1 { font-size: 1.25rem; font-weight: 600; color: #1f2937; }
+        .url-display { background-color: #ffffff; padding: 10px; border-radius: 8px; margin-bottom: 16px; font-size: 0.875rem; color: #4b5563; word-break: break-all; border: 1px solid #d1d5db; }
+        .button-group { display: flex; justify-content: space-between; margin-bottom: 16px; }
+        .button { padding: 10px 15px; border-radius: 8px; font-size: 0.875rem; font-weight: 500; cursor: pointer; transition: background-color 0.2s ease-in-out; border: none; }
+        .check-button { background-color: #3b82f6; color: white; flex-grow: 1; margin-right: 8px; }
+        .check-button:hover { background-color: #2563eb; }
+        .clear-button { background-color: #ef4444; color: white; }
+        .clear-button:hover { background-color: #dc2626; }
+        #resultArea { margin-top: 16px; padding: 12px; border-radius: 8px; font-size: 0.875rem; line-height: 1.5; min-height: 80px; background-color: #ffffff; border: 1px solid #d1d5db; white-space: pre-wrap; overflow-y: auto; max-height: 200px; }
+        .status-bar { margin-top: 12px; font-size: 0.75rem; color: #6b7280; text-align: center; }
+        .result-phishing { color: #b91c1c; font-weight: bold; }
+        .result-suspicious { color: #d97706; font-weight: bold; }
+        .result-legitimate { color: #15803d; font-weight: bold; }
+        .mitre-title { font-weight: 600; margin-top: 8px; color: #374151; }
+        .mitre-details { margin-left: 10px; font-size: 0.8rem; color: #4b5563; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="images/icon48.png" alt="Detector Icon" onerror="this.onerror=null; this.src='https://placehold.co/48x48/3b82f6/ffffff?text=PD';">
+            <h1>Phishing Detector</h1>
+        </div>
+        <div id="currentUrl" class="url-display">Loading URL...</div>
+        <div class="button-group">
+            <button id="checkUrlBtn" class="button check-button">Check Current URL</button>
+            <button id="clearBtn" class="button clear-button">Clear</button>
+        </div>
+        <div id="resultArea">Awaiting URL check...</div>
+        <div id="status" class="status-bar">Ready</div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

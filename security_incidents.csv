@@ -1,0 +1,4 @@
+timestamp,url,confidence,action
+2025-05-14 19:20:13.121452,http://secure-login-bank.com/verify.php?user=admin,0.9348187446594238,BLOCKED
+2025-05-14 19:20:13.146639,https://facebook.com.login.security.update.ddns.net,0.9995810389518738,BLOCKED
+2025-05-14 19:20:13.169632,http://paypal-confirm-account.com,0.9356886744499207,BLOCKED
